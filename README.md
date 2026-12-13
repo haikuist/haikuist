@@ -1,6 +1,8 @@
 ### Hi, I'm Reggie 👋
 
-Data Science & Big Data Technology student, born in 2008. Building small tools that solve real problems — and shipping them in public.
+Data Science & Big Data Tech undergrad | Born 2008
+
+Building small tools that solve real problems — and shipping them in public.
 
 #### 🔭 What I'm building
 
