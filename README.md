@@ -1,6 +1,6 @@
 ### Hi, I'm Reggie 👋
 
-Data Science & Big Data Technology freshman at Xiamen Huaxia College, building small tools that solve real problems — and shipping them in public.
+Building small tools that solve real problems — and shipping them in public.
 
 #### 🔭 What I'm building
 
