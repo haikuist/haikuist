@@ -10,6 +10,8 @@ Building small tools that solve real problems — and shipping them in public.
 
 **[quota-pilot](https://github.com/hchengrui9-del/quota-pilot)** — a local ledger + OpenAI-compatible proxy for LLM free quotas (Alibaba Bailian, DeepSeek). CLI + MCP server, on PyPI as `quota-pilot-cli`.
 
+[![pressure-repair](https://github-readme-stats.vercel.app/api/pin/?username=hchengrui9-del&repo=pressure-repair&theme=dark&hide_border=true)](https://github.com/hchengrui9-del/pressure-repair)
+
 #### 🛠 Stack
 
 Python · MCP · Cloudflare Workers · GitHub Actions · data pipelines
